@@ -1,0 +1,91 @@
+{
+  "_meta": {
+    "schemaVersion": 3,
+    "generated": "2026-08-21",
+    "season": "Chapter 7 Season 4",
+    "totals": { "sprites": 11, "variants": 3 },
+    "notes": ["Current season sprites", "Variants: Normal, Gold, Cheat Master"]
+  },
+
+  "variants": [
+    { "id": "normal", "name": "Normal", "letter": "", "effect": "Standard companion." },
+    { "id": "gold", "name": "Gold", "letter": "a", "effect": "Bonus Sprite XP from eliminations." },
+    { "id": "cheatmaster", "name": "Cheat Master", "letter": "b", "effect": "Enhanced ability effects." }
+  ],
+
+  "rarities": [
+    { "id": "rare", "name": "Rare", "order": 1, "color": "#3AA7F0" },
+    { "id": "epic", "name": "Epic", "order": 2, "color": "#A855F7" },
+    { "id": "legendary", "name": "Legendary", "order": 3, "color": "#F97316" },
+    { "id": "mythic", "name": "Mythic", "order": 4, "color": "#FACC15" }
+  ],
+
+  "sprites": [
+    {
+      "id": "8bit", "num": "01", "name": "8-Bit", "rarity": "rare",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Find an 8-Bit Shotgun in your first Chest and gain a core multiplier for it.",
+      "img": null
+    },
+    {
+      "id": "bush", "num": "02", "name": "Bush", "rarity": "rare",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Spawns a Bush on you after a duration. At max level, gain a Bush on elimination.",
+      "img": null
+    },
+    {
+      "id": "adventure", "num": "03", "name": "Adventure", "rarity": "rare",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Upgrade a random item in your inventory at each level.",
+      "img": null
+    },
+    {
+      "id": "jonesy", "num": "04", "name": "Jonesy", "rarity": "rare",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "After a short duration, recover some Health or Shield after being damaged.",
+      "img": null
+    },
+    {
+      "id": "shadow", "num": "05", "name": "Shadow", "rarity": "epic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Automatically reload weapons over time even when unequipped.",
+      "img": null
+    },
+    {
+      "id": "sonic", "num": "06", "name": "Sonic", "rarity": "epic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Gotta Go Fast! Sprint faster.",
+      "img": null
+    },
+    {
+      "id": "tails", "num": "07", "name": "Tails", "rarity": "epic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Hover in the air with the help of Tails.",
+      "img": null
+    },
+    {
+      "id": "killswitch", "num": "08", "name": "Killswitch", "rarity": "epic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Enter Hangtime with improved accuracy.",
+      "img": null
+    },
+    {
+      "id": "jackrabbit", "num": "09", "name": "Jackrabbit", "rarity": "legendary",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Perform another jump while mid-air.",
+      "img": null
+    },
+    {
+      "id": "klombo", "num": "10", "name": "Klombo", "rarity": "mythic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Grants random items at each level.",
+      "img": null
+    },
+    {
+      "id": "crown", "num": "11", "name": "Crown", "rarity": "mythic",
+      "variants": ["normal", "gold", "cheatmaster"],
+      "ability": "Gain extra Crown Wins after getting a Victory Royale. You can only level it up by winning matches.",
+      "img": null
+    }
+  ]
+}
